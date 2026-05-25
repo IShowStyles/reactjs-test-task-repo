@@ -1,0 +1,26 @@
+.circular-progress {
+  display: block;
+  flex-shrink: 0;
+}
+
+.circular-progress__arc {
+  transition: stroke-dashoffset 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.circular-progress__spin {
+  animation: circular-spin 1.3s linear infinite;
+  transform-origin: 110px 110px;
+}
+
+.circular-progress__label {
+  font-size: 40px;
+  font-weight: 700;
+  fill: var(--color-primary);
+  font-family: inherit;
+  letter-spacing: -1px;
+}
+
+@keyframes circular-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}

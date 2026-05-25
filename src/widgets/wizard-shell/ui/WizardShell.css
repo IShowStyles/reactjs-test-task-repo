@@ -1,0 +1,18 @@
+.wizard-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+}
+
+.wizard-shell__content {
+  flex: 1;
+  width: 100%;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 20px 0 48px;
+}
+
+.wizard-shell__content--first {
+  padding: 56px 0 48px;
+}

@@ -1,0 +1,17 @@
+.step-select__title {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+.step-select__title--first {
+  margin-bottom: 37px;
+}
+
+.step-select__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

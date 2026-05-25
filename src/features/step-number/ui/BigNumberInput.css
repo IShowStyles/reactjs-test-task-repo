@@ -1,0 +1,53 @@
+.big-number-input {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--color-border);
+  transition: border-color 0.15s;
+  cursor: text;
+  position: relative;
+}
+
+.big-number-input:focus-within {
+  border-bottom-color: var(--color-primary);
+}
+
+.big-number-input--error {
+  border-bottom-color: #ef4444;
+}
+
+.big-number-input__field {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 56px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-align: right;
+  width: 7ch;
+  min-width: 56px;
+  appearance: none;
+  -moz-appearance: textfield;
+  line-height: 1;
+  caret-color: var(--color-primary);
+}
+
+.big-number-input__field::placeholder {
+  color: #c0c4cc;
+}
+
+/* Hide spin buttons */
+.big-number-input__field::-webkit-inner-spin-button,
+.big-number-input__field::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+.big-number-input__suffix {
+  font-size: 56px;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+  line-height: 1;
+  flex-shrink: 0;
+}
