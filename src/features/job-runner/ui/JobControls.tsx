@@ -25,4 +25,7 @@ export function JobControls({ onSelect }: JobControlsProps) {
       </div>
     </>
   );
+
+
+  
 }
